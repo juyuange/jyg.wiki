@@ -10,3 +10,4 @@
 
 ***
 ![本站 二维码](http://com3.jimage.eu.org/uploads/big/7020001.jpg)
+![本站二维码](http://com3.jimage.eu.org//uploads/big/20002.jpg)
