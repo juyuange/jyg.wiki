@@ -9,4 +9,4 @@
 请自制短址，缩址，二维码使用及推广。
 
 ***
-![本站 二维码](http://com3.jimage.eu.org/uploads/big/9000001.jpg)
+![本站 二维码](http://com3.jimage.eu.org/uploads/big/30001.jpg)
