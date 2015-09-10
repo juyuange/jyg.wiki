@@ -12,4 +12,3 @@
 
 ***
 ![本站 二维码](http://bbs.juyuange.org/upload/attach/000/002/11f854765c39541233e1f4e59aae4d6a.jpg)
-![本站二维码](http://com3.jimage.eu.org//uploads/big/20002.jpg)
