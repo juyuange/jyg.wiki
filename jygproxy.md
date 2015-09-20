@@ -9,6 +9,9 @@
 
 [聚缘阁](http://6k.brght.net)
 
+[聚缘阁视频](http://d134fzbwa8nxqn.cloudfront.net/)
+
+
 请自制短址，缩址，二维码使用及推广。
 
 ***
