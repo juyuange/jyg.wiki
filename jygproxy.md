@@ -3,7 +3,7 @@
 
 [翻墙代理一](http://1kj.geoarh.hr/ip) [翻墙代理二](http://2e.gigagame.net/ip/)
 
-[聚缘阁](http://f6.kaj.li/)[聚缘阁代理安卓版下载](http://bbs8.688.org/?thread-index-fid-2-tid-57.htm)
+[聚缘阁](http://f6.kaj.li/)    [聚缘阁代理安卓版下载](http://bbs8.688.org/?thread-index-fid-2-tid-57.htm)
 
 
 请自制短址，缩址，二维码使用及推广。
