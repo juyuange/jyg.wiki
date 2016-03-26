@@ -2,6 +2,9 @@
 ### **聚缘阁代理-轻松翻墙从聚缘阁开始[3/5]**
 
 [动态网网址](http://k33e.dexas.lt/99/)
+[聚缘阁视频网](http://cv11.soulab.tk/tv/)
+[聚缘阁禁闻导航](http://cv11.soulab.tk/new)
+[聚缘阁代理论坛](http://b6.654k.net)
 
 [聚缘阁](http://e6.bex.bz/)   
 
