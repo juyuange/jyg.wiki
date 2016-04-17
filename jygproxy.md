@@ -1,9 +1,9 @@
 ![本站 二维码](http://bbs.juyuange.org/upload/attach/000/002/11f854765c39541233e1f4e59aae4d6a.jpg)
 ### **聚缘阁代理-轻松翻墙从聚缘阁开始[4/9]**
 
-[动态网网址](http://f5y.sofabot.com/99/)
-[聚缘阁视频网](http://f5y.sofabot.com/tv/)
-[聚缘阁禁闻导航](http://f5y.sofabot.com/new)
+[动态网网址](http://w3f.91282618.com/99/)
+[聚缘阁视频网](http://w3f.91282618.com/tv/)
+[聚缘阁禁闻导航](http://w3f.91282618.com/new)
 [聚缘阁代理论坛](http://bbs.666858.com)
 
 
