@@ -5,6 +5,7 @@
 [聚缘阁视频网](http://tt2w.4call.me/tv/)
 [聚缘阁禁闻导航](http://tt2w.4call.me/new)
 [聚缘阁代理论坛](http://bbs8.688.org)
+[聚缘阁](http://6k.bex.bz/)
 
 
 
