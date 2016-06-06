@@ -3,10 +3,23 @@
 ### **本页推广网址：http://uuu.my/jyg**
 
 
-[动态网网址](http://4td.wanted.hk/99/)
+[动态网网址](http://3721-1.catcher.ru/99/)
+
+[无界网网址](http://3721-1.catcher.ru/2/)
+
+[大纪元网址](http://3721-1.catcher.ru/7/)
+
+[看中国网址](http://3721-1.catcher.ru/11/)
+
+[新唐人网网址](http://3721-1.catcher.ru/5/)
+
+
 [聚缘阁视频网](http://4td.wanted.hk/tv/)
+
 [聚缘阁禁闻导航](http://4td.wanted.hk/new)
+
 [聚缘阁代理论坛](http://bbs4.sm-liker.net)
+
 [聚缘阁](http://h7.kaj.li/)
 
 
