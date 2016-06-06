@@ -14,9 +14,9 @@
 [新唐人网网址](http://3721-1.catcher.ru/5/)
 
 
-[聚缘阁视频网](http://4td.wanted.hk/tv/)
+[聚缘阁视频网](http://3721-1.catcher.ru/tv/)
 
-[聚缘阁禁闻导航](http://4td.wanted.hk/new)
+[聚缘阁禁闻导航](http://3721-1.catcher.ru/new)
 
 [聚缘阁代理论坛](http://bbs4.sm-liker.net)
 
