@@ -13,6 +13,12 @@
 
 [新唐人网网址](http://11fee.semenzalaw.com/5/)
 
+[退党网网址](http://11fee.semenzalaw.com/8/)
+
+[明慧网网址](http://11fee.semenzalaw.com/3/)
+
+[美国之音网网址](http://11fee.semenzalaw.com/0/?url=L21vYy5lc2VuaWhjYW92Lnd3dy8vQTMlcHR0aA==)
+
 
 [聚缘阁视频网](http://11fee.semenzalaw.com/tv/)
 
