@@ -4,9 +4,9 @@
 
 聚缘阁代理-轻松翻墙从聚缘阁开始[6/11日维护更新]
 
-聚缘阁新网址：http://d2.wrpd.me**
+聚缘阁新网址：http://d2.wrpd.me
 
-本页好记域名：http://uuu.my/jyg**
+本页好记域名：http://uuu.my/jyg
 
 **【海外禁网】**
 
@@ -19,6 +19,8 @@
 [看中国网址](http://11fee.semenzalaw.com/11/)
 
 [新唐人网网址](http://11fee.semenzalaw.com/5/)
+
+***
 
 [退党网网址](http://11fee.semenzalaw.com/8/)
 
