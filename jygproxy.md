@@ -1,6 +1,7 @@
 ![本站 二维码](http://bbs.juyuange.org/upload/attach/000/002/11f854765c39541233e1f4e59aae4d6a.jpg)
 ### **聚缘阁代理-轻松翻墙从聚缘阁开始[6/11日维护更新]**
 ### **聚缘阁新网址：http://d2.wrpd.me**
+### **本页好记域名：http://uuu.my/jyg**
 
 
 [动态网网址](http://11fee.semenzalaw.com/99/)
