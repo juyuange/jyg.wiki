@@ -4,6 +4,8 @@
 
 [免翻墙观看香港12.5万人烛光悼念六四视频](http://d2.wrpd.me/t-22-28)
 
+[聚缘阁代理论坛推出SSL加密网址6/12](http://bbs4.sm-liker.net/?thread-index-fid-4-tid-34.htm)
+
 聚缘阁新网址：http://d2.wrpd.me
 
 本页好记域名：http://uuu.my/jyg
