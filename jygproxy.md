@@ -10,31 +10,31 @@
 ***
 **【海外禁网】**
 
-[动态网网址](http://11fee.semenzalaw.com/99/)
+[动态网网址](http://fen.wrpd.me/99/)
 
-[无界网网址](http://11fee.semenzalaw.com/2/)
+[无界网网址](http://fen.wrpd.me/2/)
 
-[大纪元网址](http://11fee.semenzalaw.com/7/)
+[大纪元网址](http://fen.wrpd.me/7/)
 
-[看中国网址](http://11fee.semenzalaw.com/11/)
+[看中国网址](http://fen.wrpd.me/11/)
 
-[新唐人网网址](http://11fee.semenzalaw.com/5/)
+[新唐人网网址](http://fen.wrpd.me/5/)
 
-[退党网网址](http://11fee.semenzalaw.com/8/)
+[退党网网址](http://fen.wrpd.me/8/)
 
-[明慧网网址](http://11fee.semenzalaw.com/3/)
+[明慧网网址](http://fen.wrpd.me/3/)
 
-[美国之音网网址](http://11fee.semenzalaw.com/0/?url=L21vYy5lc2VuaWhjYW92Lnd3dy8vQTMlcHR0aA==)
+[美国之音网网址](http://fen.wrpd.me/0/?url=L21vYy5lc2VuaWhjYW92Lnd3dy8vQTMlcHR0aA==)
 
 ***
 
 **【聚缘阁资源】**
 
-[聚缘阁视频网](http://11fee.semenzalaw.com/tv/)
+[聚缘阁视频网](http://fen.wrpd.me/tv/)
 
 [聚缘阁禁闻导航ssl](https://x3.tdx8.eu.org/)
 
-[聚缘阁禁闻导航](http://11fee.semenzalaw.com/new)
+[聚缘阁禁闻导航](http://fen.wrpd.me/new)
 
 [聚缘阁代理论坛](http://bbs4.sm-liker.net)
 
