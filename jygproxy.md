@@ -12,9 +12,10 @@
 ***
 **【海外禁网】**
 
-[动态网网址](http://gig.corme.eu/99/)
+[动态网网址](http://gig.corme.eu/99/)   [ssl入口](https://fen.wrpd.me/614)
 
-[无界网网址](http://gig.corme.eu/2/)
+
+[无界网网址](http://gig.corme.eu/2/)   [ssl入口](https://fen.wrpd.me/2)
 
 [大纪元网址](http://gig.corme.eu/7/)
 
