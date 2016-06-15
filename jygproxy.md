@@ -16,35 +16,23 @@
 
 无界网：[高速入口](http://gig.corme.eu/2/)       [SSL入口](https://fen.wrpd.me/2)
 
-[大纪元网址](http://gig.corme.eu/7/)
+[大纪元网址](http://gig.corme.eu/7/)、[看中国网址](http://gig.corme.eu/11/)
 
-[看中国网址](http://gig.corme.eu/11/)
+[新唐人网网址](http://gig.corme.eu/5/)、[退党网网址](http://gig.corme.eu/8/)
 
-[新唐人网网址](http://gig.corme.eu/5/)
-
-[退党网网址](http://gig.corme.eu/8/)
-
-[明慧网网址](http://gig.corme.eu/3/)
-
-[美国之音网网址](http://gig.corme.eu/0/?url=L21vYy5lc2VuaWhjYW92Lnd3dy8vQTMlcHR0aA==)
+[明慧网网址](http://gig.corme.eu/3/)、[美国之音网网址](http://gig.corme.eu/0/?url=L21vYy5lc2VuaWhjYW92Lnd3dy8vQTMlcHR0aA==)
 
 ***
 【新唐人网站视频高速观看】
 
-[今日点击](https://s5.wrpd.me/0/?url=bG10aC5CQjUyJTc4NTIlNUU1MiU5QjUyJTI4NTIlN0U1MiU1QTUyJTc5NTIlNkU1MiVBODUyJUJCNTIlNEU1MiUvbG10aC43MDFnb3JwL2JnL3J0eC9tb2MudnRkdG4ubmMvL0EzJXB0dGg=)
-
-[中国禁闻](https://s5.wrpd.me/0/?url=bG10aC5CQjUyJTc5NTIlOUU1MiUxODUyJTZBNTIlN0U1MiVEQjUyJUI5NTIlNUU1MiVEQTUyJThCNTIlNEU1MiUvbG10aC45Mjhnb3JwL2JnL3J0eC9tb2MudnRkdG4ubmMvL0EzJXB0dGg=)
+[今日点击](https://s5.wrpd.me/0/?url=bG10aC5CQjUyJTc4NTIlNUU1MiU5QjUyJTI4NTIlN0U1MiU1QTUyJTc5NTIlNkU1MiVBODUyJUJCNTIlNEU1MiUvbG10aC43MDFnb3JwL2JnL3J0eC9tb2MudnRkdG4ubmMvL0EzJXB0dGg=)、[中国禁闻](https://s5.wrpd.me/0/?url=bG10aC5CQjUyJTc5NTIlOUU1MiUxODUyJTZBNTIlN0U1MiVEQjUyJUI5NTIlNUU1MiVEQTUyJThCNTIlNEU1MiUvbG10aC45Mjhnb3JwL2JnL3J0eC9tb2MudnRkdG4ubmMvL0EzJXB0dGg=)
 
 
 **【聚缘阁资源】**
 
-[聚缘阁视频网](http://gig.corme.eu/tv/)
+[聚缘阁视频网](http://gig.corme.eu/tv/)、[聚缘阁禁闻导航ssl](https://x3.tdx8.eu.org/)
 
-[聚缘阁禁闻导航ssl](https://x3.tdx8.eu.org/)
-
-[聚缘阁禁闻导航](http://gig.corme.eu/new)
-
-[聚缘阁代理论坛](http://bbs4.sm-liker.net)
+[聚缘阁禁闻导航](http://gig.corme.eu/new)、[聚缘阁代理论坛](http://bbs4.sm-liker.net)
 
 [聚缘阁](http://h7.kaj.li/)
 
