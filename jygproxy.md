@@ -6,7 +6,7 @@
 
 [免翻墙观看香港12.5万人烛光悼念六四视频](http://4c.kaj.li/t-22-28)
 
-[聚缘阁代理手机安卓版已经更新](http://bbs4.sm-liker.net/?thread-index-fid-2-tid-57.htm)
+[聚缘阁代理手机安卓版论坛下载](http://bbs4.sm-liker.net/?thread-index-fid-2-tid-57.htm)
 
 
 
