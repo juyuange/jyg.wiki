@@ -29,6 +29,12 @@
 [美国之音网网址](http://gig.corme.eu/0/?url=L21vYy5lc2VuaWhjYW92Lnd3dy8vQTMlcHR0aA==)
 
 ***
+【新唐人网站视频高速观看】
+
+[今日点击](https://s5.wrpd.me/0/?url=bG10aC5CQjUyJTc4NTIlNUU1MiU5QjUyJTI4NTIlN0U1MiU1QTUyJTc5NTIlNkU1MiVBODUyJUJCNTIlNEU1MiUvbG10aC43MDFnb3JwL2JnL3J0eC9tb2MudnRkdG4ubmMvL0EzJXB0dGg=)
+
+[中国禁闻](https://s5.wrpd.me/0/?url=bG10aC5CQjUyJTc5NTIlOUU1MiUxODUyJTZBNTIlN0U1MiVEQjUyJUI5NTIlNUU1MiVEQTUyJThCNTIlNEU1MiUvbG10aC45Mjhnb3JwL2JnL3J0eC9tb2MudnRkdG4ubmMvL0EzJXB0dGg=)
+
 
 **【聚缘阁资源】**
 
