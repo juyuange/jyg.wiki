@@ -11,10 +11,10 @@
 
 **【海外禁网】**
 
-动态网：[高速入口](http://e44.qqr26.com/99/)   \   [SSL入口](https://s3.tiandk.net/614)![](http://img.lanrentuku.com/img/allimg/1206/5-120601152049-50.gif)
+动态网：[高速入口](http://e44.qqr26.com/99/) 、 [SSL入口](https://s3.tiandk.net/614)![](http://img.lanrentuku.com/img/allimg/1206/5-120601152049-50.gif)
 
 
-无界网：[高速入口](http://e44.qqr26.com/2/)     \  [SSL入口](https://fen.wrpd.me/2)
+无界网：[高速入口](http://e44.qqr26.com/2/) 、 [SSL入口](https://fen.wrpd.me/2)
 
 [大纪元网址](http://e44.qqr26.com/7/)、[看中国网址](http://e44.qqr26.com/11/)
 
