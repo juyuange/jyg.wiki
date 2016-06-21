@@ -2,7 +2,7 @@
 
 **【本站公告】**
 
-### 聚缘阁代理手机安卓版已经更新，请赶快下载安装使用[6/18]
+### 聚缘阁代理手机安卓版已经更新，请赶快下载安装使用[6/21]
 
 [聚缘阁代理手机安卓版论坛下载](http://bbs4.sm-liker.net/?thread-index-fid-2-tid-57.htm)、[高速下载入口](http://e44.qqr26.com/xiazai/j.apk)
 
@@ -11,16 +11,16 @@
 
 **【海外禁网】**
 
-动态网：[高速入口](http://22gg.rexsama.com/99/)      [SSL入口](https://fen.wrpd.me/614)
+动态网：[高速入口](http://e44.qqr26.com/99/)      [SSL入口](https://fen.wrpd.me/614)
 
 
-无界网：[高速入口](http://22gg.rexsama.com/2/)       [SSL入口](https://fen.wrpd.me/2)
+无界网：[高速入口](http://e44.qqr26.com/2/)       [SSL入口](https://fen.wrpd.me/2)
 
-[大纪元网址](http://22gg.rexsama.com/7/)、[看中国网址](http://22gg.rexsama.com/11/)
+[大纪元网址](http://e44.qqr26.com/7/)、[看中国网址](http://e44.qqr26.com/11/)
 
-[新唐人网网址](http://22gg.rexsama.com/5/)、[退党网网址](http://22gg.rexsama.com/8/)
+[新唐人网网址](http://e44.qqr26.com/5/)、[退党网网址](http://e44.qqr26.com/8/)
 
-[明慧网网址](http://22gg.rexsama.com/3/)、[美国之音网网址](http://22gg.rexsama.com/0/?url=L21vYy5lc2VuaWhjYW92Lnd3dy8vQTMlcHR0aA==)
+[明慧网网址](http://e44.qqr26.com/3/)、[美国之音网网址](http://e44.qqr26.com/0/?url=L21vYy5lc2VuaWhjYW92Lnd3dy8vQTMlcHR0aA==)
 
 ***
 【新唐人网站视频高速观看】
@@ -34,9 +34,9 @@
 
 **【聚缘阁资源】**
 
-[聚缘阁视频网](http://22gg.rexsama.com/tv/)、[聚缘阁禁闻导航ssl](https://x3.tdx8.eu.org/)
+[聚缘阁视频网](http://e44.qqr26.com/tv/)、[聚缘阁禁闻导航ssl](https://x3.tdx8.eu.org/)
 
-[聚缘阁禁闻导航](http://22gg.rexsama.com/new)、[聚缘阁代理论坛](http://bbs4.sm-liker.net)
+[聚缘阁禁闻导航](http://e44.qqr26.com/new)、[聚缘阁代理论坛](http://bbs4.sm-liker.net)
 
 [聚缘阁](http://h7.kaj.li/)
 
