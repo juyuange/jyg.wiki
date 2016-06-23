@@ -33,13 +33,13 @@
 
 ***
 
-**【聚缘阁资源】**
+**【聚缘阁视频】**
 
-[聚缘阁视频网](http://e44.qqr26.com/tv/)、[聚缘阁禁闻导航ssl](https://x3.tdx8.eu.org/)
+[海外禁歌](http://j4.bex.bz/t-22-27)、[九评共产党](http://j4.bex.bz/t-22-1)
 
-[聚缘阁禁闻导航](http://e44.qqr26.com/new)、[聚缘阁代理论坛](http://bbs4.sm-liker.net)
+[风雨天地行](http://j4.bex.bz/t-22-2)、[细语人生](http://j4.bex.bz/t-22-4)
 
-[聚缘阁](http://h7.kaj.li/)
+[我们告诉未来](http://j4.bex.bz/t-22-6)、[自焚是骗局](http://j4.bex.bz/t-22-12)
 
 
 建议及反馈，联系聚缘阁 juyuange@gmail.com
