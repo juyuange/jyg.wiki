@@ -17,7 +17,7 @@
 动态网：[高速入口](http://h55y.cpleft.com/99/) 、 [SSL入口](https://s3.tiandk.net/614)![](http://img.lanrentuku.com/img/allimg/1206/5-120601152049-50.gif)
 
 
-无界网：[高速入口](http://h55y.cpleft.com/2/) 、 [SSL入口](https://fen.wrpd.me/2)
+无界网：[高速入口](http://h55y.cpleft.com/2/) 、 [SSL入口](https://d3.tiandk.net/2)
 
 [大纪元网址](http://h55y.cpleft.com/7/)、[看中国网址](http://h55y.cpleft.com/11/)
 
@@ -28,9 +28,9 @@
 ***
 【新唐人网站视频高速观看】
 
-[今日点击](https://s5.wrpd.me/0/?url=bG10aC5CQjUyJTc4NTIlNUU1MiU5QjUyJTI4NTIlN0U1MiU1QTUyJTc5NTIlNkU1MiVBODUyJUJCNTIlNEU1MiUvbG10aC43MDFnb3JwL2JnL3J0eC9tb2MudnRkdG4ubmMvL0EzJXB0dGg=)![](http://img.lanrentuku.com/img/allimg/1206/5-120601154112.gif)、[中国禁闻](https://s5.wrpd.me/0/?url=bG10aC5CQjUyJTc5NTIlOUU1MiUxODUyJTZBNTIlN0U1MiVEQjUyJUI5NTIlNUU1MiVEQTUyJThCNTIlNEU1MiUvbG10aC45Mjhnb3JwL2JnL3J0eC9tb2MudnRkdG4ubmMvL0EzJXB0dGg=)
+[今日点击](https://d3.tiandk.net/0/?url=bG10aC5CQjUyJTc4NTIlNUU1MiU5QjUyJTI4NTIlN0U1MiU1QTUyJTc5NTIlNkU1MiVBODUyJUJCNTIlNEU1MiUvbG10aC43MDFnb3JwL2JnL3J0eC9tb2MudnRkdG4ubmMvL0EzJXB0dGg=)![](http://img.lanrentuku.com/img/allimg/1206/5-120601154112.gif)、[中国禁闻](https://d3.tiandk.net/0/?url=bG10aC5CQjUyJTc5NTIlOUU1MiUxODUyJTZBNTIlN0U1MiVEQjUyJUI5NTIlNUU1MiVEQTUyJThCNTIlNEU1MiUvbG10aC45Mjhnb3JwL2JnL3J0eC9tb2MudnRkdG4ubmMvL0EzJXB0dGg=)
 
-[热点互动](https://s5.wrpd.me/0/?url=bG10aC5EQTUyJTI5NTIlNkU1MiU0QjUyJUI5NTIlN0U1MiU4QTUyJUE4NTIlNUU1MiUyOTUyJUFCNTIlNEU1MiU5QjUyJTI4NTIlN0U1MiVEQTUyJTM4NTIlN0U1MiUvbG10aC45OWdvcnAvYmcvcnR4L21vYy52dGR0bi5uYy8vQTMlcHR0aA==)、[微视频](https://s5.wrpd.me/0/?url=bG10aC4xOTUyJTJBNTIlOUU1MiU2ODUyJTdBNTIlOEU1MiVFQTUyJUVCNTIlNUU1MiUvbG10aC44MjExZ29ycC9iZy9ydHgvbW9jLnZ0ZHRuLm5jLy9BMyVwdHRo)
+[热点互动](https://d3.tiandk.net/0/?url=bG10aC5EQTUyJTI5NTIlNkU1MiU0QjUyJUI5NTIlN0U1MiU4QTUyJUE4NTIlNUU1MiUyOTUyJUFCNTIlNEU1MiU5QjUyJTI4NTIlN0U1MiVEQTUyJTM4NTIlN0U1MiUvbG10aC45OWdvcnAvYmcvcnR4L21vYy52dGR0bi5uYy8vQTMlcHR0aA==)、[微视频](https://d3.tiandk.net/0/?url=bG10aC4xOTUyJTJBNTIlOUU1MiU2ODUyJTdBNTIlOEU1MiVFQTUyJUVCNTIlNUU1MiUvbG10aC44MjExZ29ycC9iZy9ydHgvbW9jLnZ0ZHRuLm5jLy9BMyVwdHRo)
 
 
 ***
@@ -48,5 +48,5 @@
 
 建议及反馈，联系聚缘阁 juyuange@gmail.com
 
-本站好记域名http://uuu.my/jyg
+本站好记域名https://x.co/juyuange![](http://img.lanrentuku.com/img/allimg/1206/5-120601152049-50.gif)
 
