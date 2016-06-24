@@ -48,4 +48,4 @@
 
 建议及反馈，联系聚缘阁 juyuange@gmail.com
 
-本站好记域名https://x.co/juyuange![](http://img.lanrentuku.com/img/allimg/1206/5-120601152049-50.gif)
+本站好记域名https://x.co/juyuange
