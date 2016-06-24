@@ -37,11 +37,11 @@
 
 **【聚缘阁视频】**
 
-[海外禁歌](http://j4.bex.bz/t-22-27)、[九评共产党](http://j4.bex.bz/t-22-1)
+[海外禁歌](http://j4.bex.bz/t-22-27)、[九评共产党](http://j4.bex.bz/t-22-1)、[雷人水浒](http://j4.bex.bz/t-22-35)
 
-[风雨天地行](http://j4.bex.bz/t-22-2)、[细语人生](http://j4.bex.bz/t-22-4)
+[风雨天地行](http://j4.bex.bz/t-22-2)、[细语人生](http://j4.bex.bz/t-22-4)、[江泽民卖国](http://j4.bex.bz/t-22-13)
 
-[我们告诉未来](http://j4.bex.bz/t-22-6)、[自焚是骗局](http://j4.bex.bz/t-22-12)
+[我们告诉未来](http://j4.bex.bz/t-22-6)、[自焚是骗局](http://j4.bex.bz/t-22-12)、[六四天安门视频锦集](http://j4.bex.bz/t-22-28)
 
 ***
 
