@@ -5,7 +5,7 @@
 ### 聚缘阁代理手机安卓版已经更新，请赶快下载安装使用[6/21]
 ### 本站好记转址，请抓紧收藏备用及推广[https://x.co/jyg8](https://x.co/jyg8)[6/23]
 
-[聚缘阁代理手机安卓版论坛下载](http://bbs4.sm-liker.net/?thread-index-fid-2-tid-57.htm)、[高速下载入口](http://e44.qqr26.com/xiazai/j.apk)
+[聚缘阁代理手机安卓版论坛下载](http://bbs4.sm-liker.net/?thread-index-fid-2-tid-57.htm)、[高速下载入口](http://h55y.cpleft.com/xiazai/j.apk)
 
 [【微视频】林祖恋被抓 乌坎风波再起](http://j4.bex.b/t-23-30)
 
