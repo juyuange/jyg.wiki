@@ -14,16 +14,16 @@
 
 **【海外禁网】**
 
-动态网：[高速入口](http://e44.qqr26.com/99/) 、 [SSL入口](https://s3.tiandk.net/614)![](http://img.lanrentuku.com/img/allimg/1206/5-120601152049-50.gif)
+动态网：[高速入口](http://h55y.cpleft.com/99/) 、 [SSL入口](https://s3.tiandk.net/614)![](http://img.lanrentuku.com/img/allimg/1206/5-120601152049-50.gif)
 
 
-无界网：[高速入口](http://e44.qqr26.com/2/) 、 [SSL入口](https://fen.wrpd.me/2)
+无界网：[高速入口](http://h55y.cpleft.com/2/) 、 [SSL入口](https://fen.wrpd.me/2)
 
-[大纪元网址](http://e44.qqr26.com/7/)、[看中国网址](http://e44.qqr26.com/11/)
+[大纪元网址](http://h55y.cpleft.com/7/)、[看中国网址](http://h55y.cpleft.com/11/)
 
-[新唐人网网址](http://e44.qqr26.com/5/)、[退党网网址](http://e44.qqr26.com/8/)
+[新唐人网网址](http://h55y.cpleft.com/5/)、[退党网网址](http://h55y.cpleft.com/8/)
 
-[明慧网网址](http://e44.qqr26.com/3/)、[美国之音网网址](http://e44.qqr26.com/0/?url=L21vYy5lc2VuaWhjYW92Lnd3dy8vQTMlcHR0aA==)
+[明慧网网址](http://h55y.cpleft.com/3/)、[美国之音网网址](http://h55y.cpleft.com/0/?url=L21vYy5lc2VuaWhjYW92Lnd3dy8vQTMlcHR0aA==)
 
 ***
 【新唐人网站视频高速观看】
