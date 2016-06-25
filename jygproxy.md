@@ -7,8 +7,6 @@
 
 [聚缘阁代理手机安卓版论坛下载](http://bbs4.sm-liker.net/?thread-index-fid-2-tid-57.htm)、[高速下载入口](https://d3.tiandk.net/xiazai/j.apk)
 
-[【微视频】林祖恋被抓 乌坎风波再起](http://j4.bex.b/t-23-30)
-
 
 ***
 
