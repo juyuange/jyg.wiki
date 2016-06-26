@@ -6,7 +6,7 @@
 ### 本站好记转址，请抓紧收藏备用及推广[https://x.co/juyuange](https://x.co/juyuange)
 ### [留言本站](http://55tw.atpersada.com/lyb/)
 
-[聚缘阁代理手机安卓版论坛下载](http://bbs4.sm-liker.net/?thread-index-fid-2-tid-57.htm)、[高速下载入口](https://d3.tiandk.net/xiazai/j.apk)
+[聚缘阁代理手机安卓版论坛下载](http://bbs4.sm-liker.net/?thread-index-fid-2-tid-57.htm)、[高速下载入口](http://55tw.atpersada.com/xiazai/j.apk)
 
 
 ***
