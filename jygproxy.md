@@ -3,7 +3,7 @@
 **【本站公告】**
 
 ### 聚缘阁代理手机安卓版已经更新，请赶快下载安装使用[6/21]
-### 本站好记转址，请抓紧收藏备用及推广[https://x.co/juyuange](https://x.co/juyuange)[6/26]
+### 本站好记转址，请抓紧收藏备用及推广[https://x.co/juyuange](https://x.co/juyuange)
 
 [聚缘阁代理手机安卓版论坛下载](http://bbs4.sm-liker.net/?thread-index-fid-2-tid-57.htm)、[高速下载入口](https://d3.tiandk.net/xiazai/j.apk)
 
