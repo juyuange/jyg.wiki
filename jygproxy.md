@@ -3,26 +3,25 @@
 **【本站公告】**
 
 ### 聚缘阁代理手机安卓版已经更新，请赶快下载安装使用[6/21]
+[高速下载入口](http://4rg.dharshanrasiah.com/xiazai/j.apk)
 ### 本站好记转址，请抓紧收藏备用及推广[https://x.co/juyuange](https://x.co/juyuange)
-### [留言本站](http://55tw.atpersada.com/lyb/)
 
-[聚缘阁代理手机安卓版论坛下载](http://bbs4.sm-liker.net/?thread-index-fid-2-tid-57.htm)、[高速下载入口](http://55tw.atpersada.com/xiazai/j.apk)
 
 
 ***
 
 **【海外禁网】**
 
-动态网：[高速入口](https://d3.tiandk.net/99/) 、 [高速入口2](http://cs1.jnew9.org/369)![](http://img.lanrentuku.com/img/allimg/1206/5-120601152049-50.gif)
+动态网：[高速入口](http://4rg.dharshanrasiah.com/99/) 、 [高速入口2](http://cs1.jnew9.org/369)![](http://img.lanrentuku.com/img/allimg/1206/5-120601152049-50.gif)
 
 
-无界网：[高速入口](https://d3.tiandk.net/2/) 、 [SSL入口](https://d3.tiandk.net/2)
+无界网：[高速入口](http://4rg.dharshanrasiah.com/2/) 、 [SSL入口](https://d3.tiandk.net/2)
 
-[大纪元网址](https://d3.tiandk.net/7/)、[看中国网址](https://d3.tiandk.net/11/)
+[大纪元网址](http://4rg.dharshanrasiah.com/7/)、[看中国网址](http://4rg.dharshanrasiah.com/11/)
 
-[新唐人网网址](https://d3.tiandk.net/5/)、[退党网网址](https://d3.tiandk.net/8/)
+[新唐人网网址](http://4rg.dharshanrasiah.com/5/)、[退党网网址](http://4rg.dharshanrasiah.com/8/)
 
-[明慧网网址](https://d3.tiandk.net/3/)、[美国之音网网址](https://d3.tiandk.net/0/?url=L21vYy5lc2VuaWhjYW92Lnd3dy8vQTMlcHR0aA==)
+[明慧网网址](http://4rg.dharshanrasiah.com/3/)、[美国之音网网址](http://4rg.dharshanrasiah.com/0/?url=L21vYy5lc2VuaWhjYW92Lnd3dy8vQTMlcHR0aA==)
 
 ***
 【新唐人网站视频高速观看】
