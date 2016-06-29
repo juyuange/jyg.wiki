@@ -23,6 +23,8 @@
 
 [明慧网网址](http://4rg.dharshanrasiah.com/3/)、[美国之音网网址](http://4rg.dharshanrasiah.com/0/?url=L21vYy5lc2VuaWhjYW92Lnd3dy8vQTMlcHR0aA==)
 
+[聚缘阁视频网](http://4rg.dharshanrasiah.com/tv/)、[聚缘阁禁闻导航](http://4rg.dharshanrasiah.com/new/)
+
 ***
 【新唐人网站视频高速观看】
 
