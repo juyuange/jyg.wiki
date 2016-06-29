@@ -12,7 +12,7 @@
 
 **【海外禁网】**
 
-动态网：[高速入口](http://4rg.dharshanrasiah.com/99/) 、 [高速入口2](http://cs1.jnew9.org/369)![](http://img.lanrentuku.com/img/allimg/1206/5-120601152049-50.gif)
+动态网：[高速入口](http://4rg.dharshanrasiah.com/99/) 、 [高速入口2](https://e8.663k.eu.org/55)![](http://img.lanrentuku.com/img/allimg/1206/5-120601152049-50.gif)
 
 
 无界网：[高速入口](http://4rg.dharshanrasiah.com/2/) 、 [SSL入口](https://d3.tiandk.net/2)
