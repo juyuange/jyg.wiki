@@ -39,11 +39,11 @@
 
 **【聚缘阁视频】**
 
-[海外禁歌](http://g4.hngda.net/t-22-27)、[九评共产党](http://g4.hngda.net/t-22-1)、[雷人水浒](http://g4.hngda.net/t-22-35)
+[海外禁歌](http://f4.extrm.org/t-22-27)、[九评共产党](http://f4.extrm.org/t-22-1)、[雷人水浒](http://f4.extrm.org/t-22-35)
 
-[风雨天地行](http://g4.hngda.net/t-22-2)、[细语人生](http://g4.hngda.net/t-22-4)、[江泽民卖国](http://g4.hngda.net/t-22-13)
+[风雨天地行](http://f4.extrm.org/t-22-2)、[细语人生](http://f4.extrm.org/t-22-4)、[江泽民卖国](http://f4.extrm.org/t-22-13)
 
-[我们告诉未来](http://g4.hngda.net/t-22-6)、[自焚是骗局](http://g4.hngda.net/t-22-12)、[六四天安门视频锦集](http://g4.hngda.net/t-22-28)
+[我们告诉未来](http://f4.extrm.org/t-22-6)、[自焚是骗局](http://f4.extrm.org/t-22-12)、[六四天安门视频锦集](http://f4.extrm.org/t-22-28)
 
 ***
 
