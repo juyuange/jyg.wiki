@@ -15,7 +15,7 @@
 动态网：[高速入口](https://gs.wjyg.eu.org/99/) 、 [高速入口2](https://gs.wjyg.eu.org/55)![](http://img.lanrentuku.com/img/allimg/1206/5-120601152049-50.gif)
 
 
-无界网：[高速入口](https://gs.wjyg.eu.org/2/) 、 [SSL入口](https://xtr.wjyg.eu.org/2)
+无界网：[高速入口](https://gs.wjyg.eu.org/2/) 、 [SSL入口](https://rk.wrpd.me/2)
 
 [大纪元网址](https://gs.wjyg.eu.org/7/)、[看中国网址](https://gs.wjyg.eu.org/11/)
 
@@ -28,22 +28,22 @@
 ***
 【新唐人网站视频高速观看】
 
-[今日点击](https://xtr.wjyg.eu.org/0/?url=bG10aC5CQjUyJTc4NTIlNUU1MiU5QjUyJTI4NTIlN0U1MiU1QTUyJTc5NTIlNkU1MiVBODUyJUJCNTIlNEU1MiUvbG10aC43MDFnb3JwL2JnL3J0eC9tb2MudnRkdG4ubmMvL0EzJXB0dGg=)![](http://img.lanrentuku.com/img/allimg/1206/5-120601154112.gif)、[中国禁闻](https://xtr.wjyg.eu.org/0/?url=bG10aC5CQjUyJTc5NTIlOUU1MiUxODUyJTZBNTIlN0U1MiVEQjUyJUI5NTIlNUU1MiVEQTUyJThCNTIlNEU1MiUvbG10aC45Mjhnb3JwL2JnL3J0eC9tb2MudnRkdG4ubmMvL0EzJXB0dGg=)
+[今日点击](https://rk.wrpd.me/0/?url=bG10aC5CQjUyJTc4NTIlNUU1MiU5QjUyJTI4NTIlN0U1MiU1QTUyJTc5NTIlNkU1MiVBODUyJUJCNTIlNEU1MiUvbG10aC43MDFnb3JwL2JnL3J0eC9tb2MudnRkdG4ubmMvL0EzJXB0dGg=)![](http://img.lanrentuku.com/img/allimg/1206/5-120601154112.gif)、[中国禁闻](https://rk.wrpd.me/0/?url=bG10aC5CQjUyJTc5NTIlOUU1MiUxODUyJTZBNTIlN0U1MiVEQjUyJUI5NTIlNUU1MiVEQTUyJThCNTIlNEU1MiUvbG10aC45Mjhnb3JwL2JnL3J0eC9tb2MudnRkdG4ubmMvL0EzJXB0dGg=)
 
-[热点互动](https://xtr.wjyg.eu.org/0/?url=bG10aC5EQTUyJTI5NTIlNkU1MiU0QjUyJUI5NTIlN0U1MiU4QTUyJUE4NTIlNUU1MiUyOTUyJUFCNTIlNEU1MiU5QjUyJTI4NTIlN0U1MiVEQTUyJTM4NTIlN0U1MiUvbG10aC45OWdvcnAvYmcvcnR4L21vYy52dGR0bi5uYy8vQTMlcHR0aA==)、[微视频](https://xtr.wjyg.eu.org/0/?url=bG10aC4xOTUyJTJBNTIlOUU1MiU2ODUyJTdBNTIlOEU1MiVFQTUyJUVCNTIlNUU1MiUvbG10aC44MjExZ29ycC9iZy9ydHgvbW9jLnZ0ZHRuLm5jLy9BMyVwdHRo)
+[热点互动](https://rk.wrpd.me/0/?url=bG10aC5EQTUyJTI5NTIlNkU1MiU0QjUyJUI5NTIlN0U1MiU4QTUyJUE4NTIlNUU1MiUyOTUyJUFCNTIlNEU1MiU5QjUyJTI4NTIlN0U1MiVEQTUyJTM4NTIlN0U1MiUvbG10aC45OWdvcnAvYmcvcnR4L21vYy52dGR0bi5uYy8vQTMlcHR0aA==)、[微视频](https://rk.wrpd.me/0/?url=bG10aC4xOTUyJTJBNTIlOUU1MiU2ODUyJTdBNTIlOEU1MiVFQTUyJUVCNTIlNUU1MiUvbG10aC44MjExZ29ycC9iZy9ydHgvbW9jLnZ0ZHRuLm5jLy9BMyVwdHRo)
 
-[老外看中国](https://xtr.wjyg.eu.org/0/?url=bG10aC5EQjUyJUI5NTIlNUU1MiVEQTUyJThCNTIlNEU1MiVCODUyJUM5NTIlN0U1MiU2OTUyJTRBNTIlNUU1MiUxODUyJTA4NTIlOEU1MiUvbG10aC45MjIxZ29ycC9iZy9ydHgvbW9jLnZ0ZHRuLm5jLy9BMyVwdHRo)、[世事关心](https://xtr.wjyg.eu.org/0/?url=bG10aC4zODUyJUZCNTIlNUU1MiUzQjUyJTU4NTIlNUU1MiVCODUyJUFCNTIlNEU1MiU2OTUyJThCNTIlNEU1MiUvbG10aC45NmdvcnAvYmcvcnR4L21vYy52dGR0bi5uYy8vQTMlcHR0aA==)
+[老外看中国](https://rk.wrpd.me/0/?url=bG10aC5EQjUyJUI5NTIlNUU1MiVEQTUyJThCNTIlNEU1MiVCODUyJUM5NTIlN0U1MiU2OTUyJTRBNTIlNUU1MiUxODUyJTA4NTIlOEU1MiUvbG10aC45MjIxZ29ycC9iZy9ydHgvbW9jLnZ0ZHRuLm5jLy9BMyVwdHRo)、[世事关心](https://rk.wrpd.me/0/?url=bG10aC4zODUyJUZCNTIlNUU1MiUzQjUyJTU4NTIlNUU1MiVCODUyJUFCNTIlNEU1MiU2OTUyJThCNTIlNEU1MiUvbG10aC45NmdvcnAvYmcvcnR4L21vYy52dGR0bi5uYy8vQTMlcHR0aA==)
 
 
 ***
 
 **【聚缘阁视频】**
 
-[海外禁歌](http://f4.extrm.org/t-22-27)、[九评共产党](http://f4.extrm.org/t-22-1)、[雷人水浒](http://f4.extrm.org/t-22-35)
+[海外禁歌](http://j5.extrm.org/t-22-27)、[九评共产党](http://j5.extrm.org/t-22-1)、[雷人水浒](http://j5.extrm.org/t-22-35)
 
-[风雨天地行](http://f4.extrm.org/t-22-2)、[细语人生](http://f4.extrm.org/t-22-4)、[江泽民卖国](http://f4.extrm.org/t-22-13)
+[风雨天地行](http://j5.extrm.org/t-22-2)、[细语人生](http://j5.extrm.org/t-22-4)、[江泽民卖国](http://j5.extrm.org/t-22-13)
 
-[我们告诉未来](http://f4.extrm.org/t-22-6)、[自焚是骗局](http://f4.extrm.org/t-22-12)、[六四天安门视频锦集](http://f4.extrm.org/t-22-28)
+[我们告诉未来](http://j5.extrm.org/t-22-6)、[自焚是骗局](http://j5.extrm.org/t-22-12)、[六四天安门视频锦集](http://j5.extrm.org/t-22-28)
 
 ***
 
