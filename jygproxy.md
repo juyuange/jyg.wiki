@@ -4,7 +4,7 @@
 
 ### 聚缘阁代理手机安卓版已经更新，请赶快下载安装使用[6/21]
 [高速下载入口](https://x3s.accb.eu.org/xiazai/j.apk)
-### 本站好记转址，请抓紧收藏备用及推广[https://x.co/juyuange](https://x.co/juyuange)
+### 本站好记转址，请抓紧收藏备用及推广[https://x.co/jyg8](https://x.co/jyg8)
 
 
 
@@ -15,7 +15,7 @@
 动态网：[高速入口](https://x3s.accb.eu.org/99/) 、 [高速入口2](https://x3s.accb.eu.org/55)![](http://img.lanrentuku.com/img/allimg/1206/5-120601152049-50.gif)
 
 
-无界网：[高速入口](https://x3s.accb.eu.org/2/) 、 [SSL入口](https://rk.wrpd.me/2)
+无界网：[高速入口](https://x3s.accb.eu.org/2/) 、 [SSL入口](https://xtr.wjyg.eu.org/2)
 
 [大纪元网址](https://x3s.accb.eu.org/7/)、[看中国网址](https://x3s.accb.eu.org/11/)
 
@@ -28,11 +28,11 @@
 ***
 【新唐人网站视频高速观看】
 
-[今日点击](https://rk.wrpd.me/0/?url=bG10aC5CQjUyJTc4NTIlNUU1MiU5QjUyJTI4NTIlN0U1MiU1QTUyJTc5NTIlNkU1MiVBODUyJUJCNTIlNEU1MiUvbG10aC43MDFnb3JwL2JnL3J0eC9tb2MudnRkdG4ubmMvL0EzJXB0dGg=)![](http://img.lanrentuku.com/img/allimg/1206/5-120601154112.gif)、[中国禁闻](https://rk.wrpd.me/0/?url=bG10aC5CQjUyJTc5NTIlOUU1MiUxODUyJTZBNTIlN0U1MiVEQjUyJUI5NTIlNUU1MiVEQTUyJThCNTIlNEU1MiUvbG10aC45Mjhnb3JwL2JnL3J0eC9tb2MudnRkdG4ubmMvL0EzJXB0dGg=)
+[今日点击](https://xtr.wjyg.eu.org/0/?url=bG10aC5CQjUyJTc4NTIlNUU1MiU5QjUyJTI4NTIlN0U1MiU1QTUyJTc5NTIlNkU1MiVBODUyJUJCNTIlNEU1MiUvbG10aC43MDFnb3JwL2JnL3J0eC9tb2MudnRkdG4ubmMvL0EzJXB0dGg=)![](http://img.lanrentuku.com/img/allimg/1206/5-120601154112.gif)、[中国禁闻](https://xtr.wjyg.eu.org/0/?url=bG10aC5CQjUyJTc5NTIlOUU1MiUxODUyJTZBNTIlN0U1MiVEQjUyJUI5NTIlNUU1MiVEQTUyJThCNTIlNEU1MiUvbG10aC45Mjhnb3JwL2JnL3J0eC9tb2MudnRkdG4ubmMvL0EzJXB0dGg=)
 
-[热点互动](https://rk.wrpd.me/0/?url=bG10aC5EQTUyJTI5NTIlNkU1MiU0QjUyJUI5NTIlN0U1MiU4QTUyJUE4NTIlNUU1MiUyOTUyJUFCNTIlNEU1MiU5QjUyJTI4NTIlN0U1MiVEQTUyJTM4NTIlN0U1MiUvbG10aC45OWdvcnAvYmcvcnR4L21vYy52dGR0bi5uYy8vQTMlcHR0aA==)、[微视频](https://rk.wrpd.me/0/?url=bG10aC4xOTUyJTJBNTIlOUU1MiU2ODUyJTdBNTIlOEU1MiVFQTUyJUVCNTIlNUU1MiUvbG10aC44MjExZ29ycC9iZy9ydHgvbW9jLnZ0ZHRuLm5jLy9BMyVwdHRo)
+[热点互动](https://xtr.wjyg.eu.org/0/?url=bG10aC5EQTUyJTI5NTIlNkU1MiU0QjUyJUI5NTIlN0U1MiU4QTUyJUE4NTIlNUU1MiUyOTUyJUFCNTIlNEU1MiU5QjUyJTI4NTIlN0U1MiVEQTUyJTM4NTIlN0U1MiUvbG10aC45OWdvcnAvYmcvcnR4L21vYy52dGR0bi5uYy8vQTMlcHR0aA==)、[微视频](https://xtr.wjyg.eu.org/0/?url=bG10aC4xOTUyJTJBNTIlOUU1MiU2ODUyJTdBNTIlOEU1MiVFQTUyJUVCNTIlNUU1MiUvbG10aC44MjExZ29ycC9iZy9ydHgvbW9jLnZ0ZHRuLm5jLy9BMyVwdHRo)
 
-[老外看中国](https://rk.wrpd.me/0/?url=bG10aC5EQjUyJUI5NTIlNUU1MiVEQTUyJThCNTIlNEU1MiVCODUyJUM5NTIlN0U1MiU2OTUyJTRBNTIlNUU1MiUxODUyJTA4NTIlOEU1MiUvbG10aC45MjIxZ29ycC9iZy9ydHgvbW9jLnZ0ZHRuLm5jLy9BMyVwdHRo)、[世事关心](https://rk.wrpd.me/0/?url=bG10aC4zODUyJUZCNTIlNUU1MiUzQjUyJTU4NTIlNUU1MiVCODUyJUFCNTIlNEU1MiU2OTUyJThCNTIlNEU1MiUvbG10aC45NmdvcnAvYmcvcnR4L21vYy52dGR0bi5uYy8vQTMlcHR0aA==)
+[老外看中国](https://xtr.wjyg.eu.org/0/?url=bG10aC5EQjUyJUI5NTIlNUU1MiVEQTUyJThCNTIlNEU1MiVCODUyJUM5NTIlN0U1MiU2OTUyJTRBNTIlNUU1MiUxODUyJTA4NTIlOEU1MiUvbG10aC45MjIxZ29ycC9iZy9ydHgvbW9jLnZ0ZHRuLm5jLy9BMyVwdHRo)、[世事关心](https://xtr.wjyg.eu.org/0/?url=bG10aC4zODUyJUZCNTIlNUU1MiUzQjUyJTU4NTIlNUU1MiVCODUyJUFCNTIlNEU1MiU2OTUyJThCNTIlNEU1MiUvbG10aC45NmdvcnAvYmcvcnR4L21vYy52dGR0bi5uYy8vQTMlcHR0aA==)
 
 
 ***
