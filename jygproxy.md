@@ -3,7 +3,7 @@
 **【本站公告】**
 
 ### 聚缘阁代理手机安卓版已经更新，请赶快下载安装使用[6/21]
-[高速下载入口](https://xtr.da77.eu.org/xiazai/j.apk)
+[高速下载入口](https://h4d.da77.eu.org/xiazai/j.apk)
 ### 本站好记转址，请抓紧收藏备用及推广[https://x.co/juyuange](https://x.co/juyuange)
 
 
@@ -12,18 +12,18 @@
 
 **【海外禁网】**
 
-动态网：[高速入口](https://xtr.da77.eu.org/99/) 、 [高速入口2](https://xtr.da77.eu.org/55)![](http://img.lanrentuku.com/img/allimg/1206/5-120601152049-50.gif)
+动态网：[高速入口](https://h4d.da77.eu.org/99/) 、 [高速入口2](https://h4d.da77.eu.org/55)![](http://img.lanrentuku.com/img/allimg/1206/5-120601152049-50.gif)
 
 
-无界网：[高速入口](https://xtr.da77.eu.org/2/) 、 [SSL入口](https://d6.tiandk.net/2)
+无界网：[高速入口](https://h4d.da77.eu.org/2/) 、 [SSL入口](https://d6.tiandk.net/2)
 
-[大纪元网址](https://xtr.da77.eu.org/7/)、[看中国网址](https://xtr.da77.eu.org/11/)
+[大纪元网址](https://h4d.da77.eu.org/7/)、[看中国网址](https://h4d.da77.eu.org/11/)
 
-[新唐人网网址](https://xtr.da77.eu.org/5/)、[退党网网址](https://xtr.da77.eu.org/8/)
+[新唐人网网址](https://h4d.da77.eu.org/5/)、[退党网网址](https://h4d.da77.eu.org/8/)
 
-[明慧网网址](https://xtr.da77.eu.org/3/)、[美国之音网网址](https://xtr.da77.eu.org/0/?url=L21vYy5lc2VuaWhjYW92Lnd3dy8vQTMlcHR0aA==)
+[明慧网网址](https://h4d.da77.eu.org/3/)、[美国之音网网址](https://h4d.da77.eu.org/0/?url=L21vYy5lc2VuaWhjYW92Lnd3dy8vQTMlcHR0aA==)
 
-[聚缘阁视频网](https://xtr.da77.eu.org/tv/)、[聚缘阁禁闻导航](https://xtr.da77.eu.org/new/)
+[聚缘阁视频网](https://h4d.da77.eu.org/tv/)、[聚缘阁禁闻导航](https://h4d.da77.eu.org/new/)
 
 ***
 【新唐人网站视频高速观看】
@@ -56,7 +56,7 @@
 **【本站公告】**
 
 ### 聚缘阁代理手机安卓版已经更新，请赶快下载安装使用[6/21]
-[高速下载入口](https://xtr.da77.eu.org/xiazai/j.apk)
+[高速下载入口](https://h4d.da77.eu.org/xiazai/j.apk)
 ### 本站好记转址，请抓紧收藏备用及推广[https://x.co/juyuange](https://x.co/juyuange)
 
 
@@ -65,18 +65,18 @@
 
 **【海外禁网】**
 
-动态网：[高速入口](https://xtr.da77.eu.org/99/) 、 [高速入口2](https://xtr.da77.eu.org/55)![](http://img.lanrentuku.com/img/allimg/1206/5-120601152049-50.gif)
+动态网：[高速入口](https://h4d.da77.eu.org/99/) 、 [高速入口2](https://h4d.da77.eu.org/55)![](http://img.lanrentuku.com/img/allimg/1206/5-120601152049-50.gif)
 
 
-无界网：[高速入口](https://xtr.da77.eu.org/2/) 、 [SSL入口](https://d6.tiandk.net/2)
+无界网：[高速入口](https://h4d.da77.eu.org/2/) 、 [SSL入口](https://d6.tiandk.net/2)
 
-[大纪元网址](https://xtr.da77.eu.org/7/)、[看中国网址](https://xtr.da77.eu.org/11/)
+[大纪元网址](https://h4d.da77.eu.org/7/)、[看中国网址](https://h4d.da77.eu.org/11/)
 
-[新唐人网网址](https://xtr.da77.eu.org/5/)、[退党网网址](https://xtr.da77.eu.org/8/)
+[新唐人网网址](https://h4d.da77.eu.org/5/)、[退党网网址](https://h4d.da77.eu.org/8/)
 
-[明慧网网址](https://xtr.da77.eu.org/3/)、[美国之音网网址](https://xtr.da77.eu.org/0/?url=L21vYy5lc2VuaWhjYW92Lnd3dy8vQTMlcHR0aA==)
+[明慧网网址](https://h4d.da77.eu.org/3/)、[美国之音网网址](https://h4d.da77.eu.org/0/?url=L21vYy5lc2VuaWhjYW92Lnd3dy8vQTMlcHR0aA==)
 
-[聚缘阁视频网](https://xtr.da77.eu.org/tv/)、[聚缘阁禁闻导航](https://xtr.da77.eu.org/new/)
+[聚缘阁视频网](https://h4d.da77.eu.org/tv/)、[聚缘阁禁闻导航](https://h4d.da77.eu.org/new/)
 
 ***
 【新唐人网站视频高速观看】
