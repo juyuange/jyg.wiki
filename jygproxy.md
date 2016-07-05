@@ -51,4 +51,3 @@
 建议及反馈，联系聚缘阁 juyuange@gmail.com
 
 本站好记域名https://x.co/juyuange
-![本站 二维码](http://bbs.juyuange.org/upload/attach/000/002/11f854765c39541233e1f4e59aae4d6a.jpg)
