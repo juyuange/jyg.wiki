@@ -2,8 +2,8 @@
 
 **【本站公告】**
 
-### 聚缘阁代理手机安卓版已经更新，请赶快下载安装使用[6/21]
-[高速下载入口](https://h4d.da77.eu.org/xiazai/j.apk)
+### [天灭中共，肇庆万人反建垃圾焚化厂 三千警镇压【7/3】](http://gh.everjiu.com)
+
 ### 本站好记转址，请抓紧收藏备用及推广[https://x.co/juyuange](https://x.co/juyuange)
 
 
@@ -39,11 +39,11 @@
 
 **【聚缘阁视频】**
 
-[海外禁歌](http://j6.extrm.org/t-22-27)、[九评共产党](http://j6.extrm.org/t-22-1)、[雷人水浒](http://j6.extrm.org/t-22-35)
+[海外禁歌](http://gh.everjiu.com/t-22-27)、[九评共产党](http://gh.everjiu.com/t-22-1)、[雷人水浒](http://gh.everjiu.com/t-22-35)
 
-[风雨天地行](http://j6.extrm.org/t-22-2)、[细语人生](http://j6.extrm.org/t-22-4)、[江泽民卖国](http://j6.extrm.org/t-22-13)
+[风雨天地行](http://gh.everjiu.com/t-22-2)、[细语人生](http://gh.everjiu.com/t-22-4)、[江泽民卖国](http://gh.everjiu.com/t-22-13)
 
-[我们告诉未来](http://j6.extrm.org/t-22-6)、[自焚是骗局](http://j6.extrm.org/t-22-12)、[六四天安门视频锦集](http://j6.extrm.org/t-22-28)
+[我们告诉未来](http://gh.everjiu.com/t-22-6)、[自焚是骗局](http://gh.everjiu.com/t-22-12)、[六四天安门视频锦集](http://gh.everjiu.com/t-22-28)
 
 ***
 
@@ -92,11 +92,11 @@
 
 **【聚缘阁视频】**
 
-[海外禁歌](http://j6.extrm.org/t-22-27)、[九评共产党](http://j6.extrm.org/t-22-1)、[雷人水浒](http://j6.extrm.org/t-22-35)
+[海外禁歌](http://gh.everjiu.com/t-22-27)、[九评共产党](http://gh.everjiu.com/t-22-1)、[雷人水浒](http://gh.everjiu.com/t-22-35)
 
-[风雨天地行](http://j6.extrm.org/t-22-2)、[细语人生](http://j6.extrm.org/t-22-4)、[江泽民卖国](http://j6.extrm.org/t-22-13)
+[风雨天地行](http://gh.everjiu.com/t-22-2)、[细语人生](http://gh.everjiu.com/t-22-4)、[江泽民卖国](http://gh.everjiu.com/t-22-13)
 
-[我们告诉未来](http://j6.extrm.org/t-22-6)、[自焚是骗局](http://j6.extrm.org/t-22-12)、[六四天安门视频锦集](http://j6.extrm.org/t-22-28)
+[我们告诉未来](http://gh.everjiu.com/t-22-6)、[自焚是骗局](http://gh.everjiu.com/t-22-12)、[六四天安门视频锦集](http://gh.everjiu.com/t-22-28)
 
 ***
 
