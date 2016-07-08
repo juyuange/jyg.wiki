@@ -3,7 +3,7 @@
 
 **【本站公告】**
 
-### [天灭中共，肇庆万人反建垃圾焚化厂 三千警镇压【7/3】](http://gh.everjiu.com/t-23-37)
+### [天灭中共，肇庆万人反建垃圾焚化厂 三千警镇压【7/3】](http://e4.everjiu.com/t-23-37)
 
 ### 本站好记转址，请抓紧收藏备用及推广[https://x.co/juyuange](https://x.co/juyuange)
 
@@ -40,11 +40,11 @@
 
 **【聚缘阁视频】**
 
-[海外禁歌](http://gh.everjiu.com/t-22-27)、[九评共产党](http://gh.everjiu.com/t-22-1)、[雷人水浒](http://gh.everjiu.com/t-22-35)
+[海外禁歌](http://e4.everjiu.com/t-22-27)、[九评共产党](http://e4.everjiu.com/t-22-1)、[雷人水浒](http://e4.everjiu.com/t-22-35)
 
-[风雨天地行](http://gh.everjiu.com/t-22-2)、[细语人生](http://gh.everjiu.com/t-22-4)、[江泽民卖国](http://gh.everjiu.com/t-22-13)
+[风雨天地行](http://e4.everjiu.com/t-22-2)、[细语人生](http://e4.everjiu.com/t-22-4)、[江泽民卖国](http://e4.everjiu.com/t-22-13)
 
-[我们告诉未来](http://gh.everjiu.com/t-22-6)、[自焚是骗局](http://gh.everjiu.com/t-22-12)、[六四天安门视频锦集](http://gh.everjiu.com/t-22-28)
+[我们告诉未来](http://e4.everjiu.com/t-22-6)、[自焚是骗局](http://e4.everjiu.com/t-22-12)、[六四天安门视频锦集](http://e4.everjiu.com/t-22-28)
 
 ***
 
