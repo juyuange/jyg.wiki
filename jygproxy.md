@@ -13,18 +13,18 @@
 
 **【海外禁网】**
 
-动态网：[高速入口](https://dd4.tdx8.eu.org/59/) 、 [高速入口2](https://hao123.tdx8.eu.org/55)![](http://img.lanrentuku.com/img/allimg/1206/5-120601152049-50.gif)
+动态网：[高速入口](https://55cc.jygbbs8.eu.org/559/) 、 [高速入口2](https://xw1.jygbbs8.eu.org/585)![](http://img.lanrentuku.com/img/allimg/1206/5-120601152049-50.gif)
 
 
-无界网：[高速入口](https://dd4.tdx8.eu.org/2/) 、 [SSL入口](https://d9.tiandk.net/2)
+无界网：[高速入口](https://55cc.jygbbs8.eu.org/2/) 、 [SSL入口](https://d9.tiandk.net/2)
 
-[大纪元网址](https://dd4.tdx8.eu.org/7/)、[看中国网址](https://dd4.tdx8.eu.org/11/)
+[大纪元网址](https://55cc.jygbbs8.eu.org/7/)、[看中国网址](https://55cc.jygbbs8.eu.org/11/)
 
-[新唐人网网址](https://dd4.tdx8.eu.org/5/)、[退党网网址](https://dd4.tdx8.eu.org/8/)
+[新唐人网网址](https://55cc.jygbbs8.eu.org/5/)、[退党网网址](https://55cc.jygbbs8.eu.org/8/)
 
-[明慧网网址](https://dd4.tdx8.eu.org/3/)、[美国之音网网址](https://dd4.tdx8.eu.org/0/?url=L21vYy5lc2VuaWhjYW92Lnd3dy8vQTMlcHR0aA==)
+[明慧网网址](https://55cc.jygbbs8.eu.org/3/)、[美国之音网网址](https://55cc.jygbbs8.eu.org/0/?url=L21vYy5lc2VuaWhjYW92Lnd3dy8vQTMlcHR0aA==)
 
-[聚缘阁视频网](https://dd4.tdx8.eu.org/tv/)、[聚缘阁禁闻导航](https://dd4.tdx8.eu.org/new/)
+[聚缘阁视频网](https://55cc.jygbbs8.eu.org/tv/)、[聚缘阁禁闻导航](https://55cc.jygbbs8.eu.org/new/)
 
 ***
 【新唐人网站视频高速观看】
