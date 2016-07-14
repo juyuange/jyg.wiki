@@ -5,9 +5,7 @@
 
 ### 本网页已经被监控，代理有效性不长，建议给我们来信获取代理
 请抄下以下网址备用
-
-动态网：https://jyg.mk65.eu.org/123/123
-https://e5.matk.eu.org/564/jyg
+https://cw4.latp.eu.org/66/hao
 
 联系聚缘阁 juyuange@gmail.com
 
