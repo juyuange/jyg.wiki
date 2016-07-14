@@ -12,8 +12,7 @@
 
 **【海外禁网】**
 
-动态网：[高速入口]
-(https://wt1.ct35.eu.org/559/555555555)
+动态网：https://jyg.mk65.eu.org/123/123
 
 ，联系聚缘阁 juyuange@gmail.com
 
