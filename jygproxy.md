@@ -1,6 +1,6 @@
 
 ![本站 二维码](http://bbs.juyuange.org/upload/attach/000/002/11f854765c39541233e1f4e59aae4d6a.jpg)
-![聚缘阁网址](http://jyg-com2.appsptot.com/uploads/big/5723348596162560.jpg)
+![聚缘阁图片](http://2.j9987.com/uploads/big/5723348596162560.jpg)
 
 **【本站公告】**
 
