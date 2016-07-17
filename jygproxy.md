@@ -8,8 +8,9 @@
 新唐人邀请专家谈南海问题，很精彩的。。。
 
 [点击进入](http://m2.kaj.li/t-22-39)
+[翻墙代理入口](https://daewm.7749.eu.org/66)
 
-[更多翻墙代理请登录聚缘阁代理论坛](http://bbs.dnlgl.com/?forum-index-fid-1.htm)
+[更多翻墙代理请登录聚缘阁代理论坛](http://bbs3.emelinegibbs.com/?forum-index-fid-1.htm)
 ### 轻松翻墙从聚缘阁开始，本网页被监控，不再提供翻墙代理
 
 
