@@ -1,10 +1,9 @@
 
-![本站 二维码](http://bbs.juyuange.org/upload/attach/000/002/11f854765c39541233e1f4e59aae4d6a.jpg)
+![本站 二维码](http://m3.kaj.li/uploads/big/5717271485874176.jpg)
 
 **【本站公告】**
 
-
-[翻墙代理入口](http://csfgg.atpersada.com/63)
+[720法轮功反迫害17周年视频锦集](http://mw.kaj.li/t-2-63)
 
 ### 轻松翻墙从聚缘阁开始，本网页被监控，不再提供翻墙代理
 
