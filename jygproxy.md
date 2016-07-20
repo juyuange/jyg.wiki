@@ -2,6 +2,7 @@
 ![停止迫害](http://images.juyuange.net/files/3b0tpcd9.jpg)
 
 **【本站公告】**
+## 停止迫害法轮大法弟子，停止网络封锁！【2016/7/20】
 
 [720法轮功反迫害17周年视频锦集](http://mw.kaj.li/t-2-63)
 
