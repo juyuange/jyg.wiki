@@ -1,5 +1,5 @@
 
-![本站 二维码](http://m3.kaj.li/uploads/big/5717271485874176.jpg)
+![停止迫害](http://images.juyuange.net/files/3b0tpcd9.jpg)
 
 **【本站公告】**
 
