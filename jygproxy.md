@@ -8,9 +8,9 @@
 
 [九评共产党](http://mw.kaj.li/t-22-1)
 
-[风雨天地行](http://fe.promptrans.com/t-22-2)
+[风雨天地行](http://mw.kaj.li/t-22-2)
 
-[海外禁歌](http://fe.promptrans.com/t-22-27)
+[海外禁歌](http://mw.kaj.li/t-22-27)
 
 ### 轻松翻墙从聚缘阁开始，本网页被监控，不再提供翻墙代理
 
