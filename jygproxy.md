@@ -2,13 +2,13 @@
 **【本站公告】**
 ## 愿你知真相，早日结善缘
 
-[720法轮功反迫害17周年视频锦集](http://d1c92c2mef4lcz.cloudfront.net/t-2-63)
+[720法轮功反迫害17周年视频锦集](http://d3k18ppdoon6wv.cloudfront.net/t-2-63)
 
-[九评共产党](http://d1c92c2mef4lcz.cloudfront.net/t-22-1)
+[九评共产党](http://d3k18ppdoon6wv.cloudfront.net/t-22-1)
 
-[风雨天地行](http://d1c92c2mef4lcz.cloudfront.net/t-22-2)
+[风雨天地行](http://d3k18ppdoon6wv.cloudfront.net/t-22-2)
 
-[海外禁歌](http://d1c92c2mef4lcz.cloudfront.net/t-22-27)
+[海外禁歌](http://d3k18ppdoon6wv.cloudfront.net/t-22-27)
 
 ### 轻松翻墙从聚缘阁开始，本网页被监控，不再提供翻墙代理
 
