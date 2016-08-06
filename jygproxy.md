@@ -1,6 +1,7 @@
 
 **【本站公告】**
 ## 愿你知真相，早日结善缘
+[动态网高速入口](https://sj.wjyg.eu.org/22/dt)
 
 [720法轮功反迫害17周年视频锦集](http://d3k18ppdoon6wv.cloudfront.net/t-2-63)
 
