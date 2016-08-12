@@ -1,6 +1,6 @@
-
+![](http://images.juyuange.net/files/ae7xvo86.jpg)
 **【本站公告】**
-## 愿你知真相，早日结善缘
+## 提供一流代理资源，助你安全自由冲浪！
 [动态网高速入口](https://sj.wjyg.eu.org/22/dt)
 [无界网高速入口](https://sj.wjyg.eu.org/2/wj)
 
