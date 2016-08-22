@@ -19,13 +19,13 @@
 ***
 ## 聚缘阁视频
 
-[720法轮功反迫害17周年视频锦集](http://22k.jnew9.org/t-2-63)
+[720法轮功反迫害17周年视频锦集](http://64t.jnew9.org/t-2-63)
 
-[九评共产党](http://22k.jnew9.org/t-22-1)
+[九评共产党](http://64t.jnew9.org/t-22-1)
 
-[风雨天地行](http://22k.jnew9.org/t-22-2)
+[风雨天地行](http://64t.jnew9.org/t-22-2)
 
-[海外禁歌](http://22k.jnew9.org/t-22-27)
+[海外禁歌](http://64t.jnew9.org/t-22-27)
 
 
 
@@ -36,4 +36,5 @@
 ## 请来信索取代理
 
 联系聚缘阁 juyuange@gmail.com
+本站域名https://x.co/juyuange
 
