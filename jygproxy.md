@@ -1,41 +1,26 @@
 ![](http://images.juyuange.net/files/ae7xvo86.jpg)
+### 轻松翻墙，从聚缘阁开始！
 
-## 提供一流代理资源，助你安全自由冲浪！
-[动态网高速入口](https://sj.wjyg.eu.org/22/dt)|[无界网高速入口](https://sj.wjyg.eu.org/2/wj)
+[聚缘阁代理安卓版下载](http://sj.jnew9.org/xiazai/j.apk)
+***
+[动态网高速入口](http://sj.jnew9.org/22)     [无界网高速入口](http://sj.jnew9.org/2)
 
-**[聚缘阁代理安卓版下载](https://r32.fret.eu.org/xiazai/j.apk)**
+**[动态网](http://sj.jnew9.org/52/dt)**
 
 ***
 ## 海外禁网
-[大纪元](https://sj.wjyg.eu.org/7/djy)|[看中国](https://sj.wjyg.eu.org/11/kk)|
+[明慧网](http://sj.jnew9.org/3)     [大纪元](http://sj.jnew9.org/7/djy)    [看中国](http://sj.jnew9.org/11)
 
-[新唐人](https://sj.wjyg.eu.org/5/xtr)|[阿波罗新闻网](https://sj.wjyg.eu.org/13/a)
+[新唐人](http://sj.jnew9.org/5)    [退党网](http://25j.da77.eu.org/8)   [阿波罗](http://sj.jnew9.org/13)
 
-[明慧网](https://sj.wjyg.eu.org/3/mh3)|[希望之声](https://sj.wjyg.eu.org/9/x)|
+[聚缘阁视频网](http://sj.jnew9.org/tv)  [聚缘阁禁闻导航](http://sj.jnew9.org/new/)
+## 聚缘阁视频
+[海外禁歌](http://28v.jnew9.org/t-22-27)  [九评共产党](http://28v.jnew9.org/t-22-1)  [风雨天地行](http://28v.jnew9.org/t-22-2)
 
+[细语人生](http://28v.jnew9.org/t-22-4) [自焚是骗局](http://28v.jnew9.org/t-22-12)
 
-[退党网](https://sj.wjyg.eu.org/8/td)|[中国观察](https://sj.wjyg.eu.org/0/?url=YmcvdGVuLmVjaW92eWFiLnJlbmltYXhlYW5paGMvL0EzJXB0dGg=)|
 
 ***
-## 聚缘阁视频
+联系聚缘阁：juyuange@gmail.com
 
-[720法轮功反迫害17周年视频锦集](http://j88.jnew9.org/t-2-63)
-
-[九评共产党](http://j88.jnew9.org/t-22-1)
-
-[风雨天地行](http://j88.jnew9.org/t-22-2)
-
-[海外禁歌](http://j88.jnew9.org/t-22-27)
-
-
-
-
-
-
-
-## 请来信索取代理
-
-联系聚缘阁 juyuange@gmail.com
-
-**本站域名https://x.co/juyuange**
-
+本页固定网址：https://git.io/jyg10
