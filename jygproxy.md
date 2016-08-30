@@ -15,7 +15,7 @@
 
 [聚缘阁视频网](http://sj.jnew9.org/tv)  [聚缘阁禁闻导航](http://sj.jnew9.org/new/)
 ## 聚缘阁视频
-[海外禁歌](http://jtiao.jnew9.org/t-22-27)  [九评共产党](http://jtiao.jnew9.org/t-22-1)  [风雨天地行](http://28v.jnew9.org/t-22-2)
+[海外禁歌](http://jtiao.jnew9.org/t-22-27)  [九评共产党](http://jtiao.jnew9.org/t-22-1)  [风雨天地行](http://jtiao.jnew9.org/t-22-2)
 
 [细语人生](http://jtiao.jnew9.org/t-22-4) [自焚是骗局](http://jtiao.jnew9.org/t-22-12)
 
