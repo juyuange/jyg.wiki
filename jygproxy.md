@@ -5,7 +5,7 @@
 ***
 [动态网高速入口](https://vd4.425hao.eu.org/22)     [无界网高速入口](https://vd4.425hao.eu.org/2)
 
-**[动态网](http://sj.jnew9.org/52/dt)**
+**[动态网](https://58y.7749.eu.org/)**
 
 ***
 ## 海外禁网
