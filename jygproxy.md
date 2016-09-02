@@ -5,7 +5,7 @@
 ***
 [动态网高速入口](https://vd4.425hao.eu.org/22)     [无界网高速入口](https://vd4.425hao.eu.org/2)
 
-**[动态网](https://58y.7749.eu.org/)**
+**[动态网](https://58y.7749.eu.org/58/dong)**
 
 ***
 ## 海外禁网
@@ -15,9 +15,9 @@
 
 [聚缘阁视频网](https://vd4.425hao.eu.org/tv)  [聚缘阁禁闻导航](https://vd4.425hao.eu.org/new/)
 ## 聚缘阁视频
-[海外禁歌](http://jtiao.jnew9.org/t-22-27)  [九评共产党](http://jtiao.jnew9.org/t-22-1)  [风雨天地行](http://jtiao.jnew9.org/t-22-2)
+[海外禁歌](http://d3rpjzcmg715sz.cloudfront.net/t-22-27)  [九评共产党](http://d3rpjzcmg715sz.cloudfront.net/t-22-1)  [风雨天地行](http://d3rpjzcmg715sz.cloudfront.net/t-22-2)
 
-[细语人生](http://jtiao.jnew9.org/t-22-4) [自焚是骗局](http://jtiao.jnew9.org/t-22-12)
+[细语人生](http://d3rpjzcmg715sz.cloudfront.net/t-22-4) [自焚是骗局](http://d3rpjzcmg715sz.cloudfront.net/t-22-12)
 
 ##新唐人视频
 [今日点击](https://d1zihm836x1oa1.cloudfront.net/0/?url=bG10aC5CQjUyJTc4NTIlNUU1MiU5QjUyJTI4NTIlN0U1MiU1QTUyJTc5NTIlNkU1MiVBODUyJUJCNTIlNEU1MiUvbG10aC43MDFnb3JwL2JnL3J0eC9tb2MudnRkdG4ubmMvL0EzJXB0dGg=)
