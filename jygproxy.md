@@ -3,7 +3,7 @@
 
 [聚缘阁代理安卓版下载](https://sj.da77.eu.org/xiazai/j.apk)
 ***
-[动态网高速入口](https://sj.da77.eu.org/22)     [无界网高速入口](https://sj.da77.eu.org/2)
+[动态网高速入口](http://126.psykonas.dk/22)     [无界网高速入口](http://126.psykonas.dk/2)
 
 **[动态网](https://58y.7749.eu.org/58/dong)**
 
