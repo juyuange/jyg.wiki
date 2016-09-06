@@ -5,7 +5,7 @@
 ***
 [动态网高速入口](https://903.bg76.eu.org/22)     [无界网高速入口](https://903.bg76.eu.org/2)
 
-**[动态网](http://ccw.fluimec.com.br/58/dong)**
+**[动态网](https://fe.bg76.eu.org/58/dong)**
 
 ***
 ## 海外禁网
