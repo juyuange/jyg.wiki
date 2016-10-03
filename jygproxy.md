@@ -5,7 +5,7 @@
 ***
 [动态网高速入口](https://x.co/jygproxy)    
 
- [动态网随机入口](https://sjrk.pers.eu.org/jw/0)
+ [动态网随机入口](http://sj.oex.nu/jw/0)
 
  [聚缘阁入口](https://x.co/jyghao)
 
