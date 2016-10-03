@@ -3,7 +3,7 @@
 
 [聚缘阁代理安卓版下载](https://f3t.fwke.eu.org/xiazai/j.apk)
 ***
-[动态网高速入口](https://x.co/jygproxy)    
+[动态网高速入口](https://dle7aob8c1opb.cloudfront.net/jw/0)    
 
  [动态网随机入口](http://sj.oex.nu/jw/0)
 
