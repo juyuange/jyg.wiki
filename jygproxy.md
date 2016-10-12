@@ -6,8 +6,7 @@
 
  [动态网随机入口](http://sj.oex.nu/jw/0)
 
- [聚缘阁入口](https://x.co/jyghao)
-
+ [聚缘阁入口](http://q3.654k.net)
 
 
 
