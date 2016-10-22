@@ -1,12 +1,11 @@
 ![](http://images.juyuange.net/files/ae7xvo86.jpg)
 ### 轻松翻墙，从聚缘阁开始！
 
-[聚缘阁代理安卓版下载](https://f3t.fwke.eu.org/xiazai/j.apk)
 *** 
 
- [动态网随机入口](http://sj.oex.nu/jw/0)
+ [动态网随机入口](https://git.io/jyg10)
 
- [聚缘阁入口](http://q3.654k.net)
+
 
 
 
